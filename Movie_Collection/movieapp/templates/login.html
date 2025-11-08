@@ -1,0 +1,14 @@
+{% extends 'home.html' %}
+
+{% block main %}
+    <div class="d-flex vw-100 vh-100 align-items-center justify-content-center">
+        <div>
+            <h1>Login</h1>
+        <form action="" method="post">
+            {% csrf_token %}
+            {{form}}
+            <input type="submit" class="btn btn-success">
+        </form>
+    </div>
+    </div>
+{% endblock %}

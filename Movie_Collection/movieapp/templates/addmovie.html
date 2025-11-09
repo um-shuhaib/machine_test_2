@@ -4,7 +4,7 @@
     <div class="d-flex vw-100 vh-100 align-items-center justify-content-center">
         <div>
             <h1>Create Movie</h1>
-        <form action="" method="post" enctype="multipart/form-data">
+        <form class="shadow" action="" method="post" enctype="multipart/form-data">
             {% csrf_token %}
             {{form}}
             <input type="submit" class="btn btn-primary">
